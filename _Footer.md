@@ -1,0 +1,1 @@
+This wiki describes repo-traffic 1.0.0b1 and was last updated on 2026-10-08. The tool is MIT licensed. Report problems in the [issues](https://github.com/m4bwav/repo-traffic/issues). On PyPI: [repo-traffic](https://pypi.org/project/repo-traffic/).
